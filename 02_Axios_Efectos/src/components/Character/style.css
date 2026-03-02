@@ -1,0 +1,15 @@
+
+.MainContainer{
+    display: flex;
+    flex-direction: row;
+    padding: 8px;
+    gap: 15px;
+    border: solid 2px #CCC;
+}
+
+.characterDataContainer{
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 6px 15px 6px 0px;
+}

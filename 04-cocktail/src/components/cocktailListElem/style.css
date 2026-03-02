@@ -1,0 +1,14 @@
+.MainContainer{
+    display: flex;
+    flex-direction: row;
+    padding: 8px;
+    gap: 15px;
+    border: solid 2px #CCC;
+}
+
+.Elem{
+    display: flex;
+    flex-direction: column;
+    width: 30%;
+    height: auto;
+}
