@@ -47,3 +47,9 @@ a {
     color-scheme: dark;
   }
 }
+
+.bordeToFeo{
+  padding: 5px;
+  background-color: #FABADA;
+  min-height: 100vh;
+}

@@ -1,0 +1,10 @@
+.rosayPuñetazoEnElOjo{
+  padding: 5px;
+  background-color: #bafaca;
+  min-height: 100vh;
+}
+
+.algo{
+    display: flex;
+    flex-direction: column;
+}
